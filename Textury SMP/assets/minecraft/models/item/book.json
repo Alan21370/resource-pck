@@ -1,0 +1,12 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "item/book"
+  },
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 2001 },
+      "model": "item/revive_book"
+    }
+  ]
+}
